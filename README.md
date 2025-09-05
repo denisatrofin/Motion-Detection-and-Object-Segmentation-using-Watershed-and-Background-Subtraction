@@ -1,0 +1,2 @@
+# Motion-Detection-and-Object-Segmentation-using-Watershed-and-Background-Subtraction
+This project performs motion detection and object segmentation in video files using background subtraction methods (MOG2 or KNN) and the Watershed algorithm. The pipeline includes preprocessing and morphological operations to remove noise and extract regions of interest, with contours and bounding boxes drawn around detected objects.
